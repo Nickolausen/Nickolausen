@@ -1,4 +1,8 @@
-# 👾 _Nickolausen_
+
+<h1> 
+  &nbsp;<img src="assets/hi.gif" width="48" /> Hi! Nickolausen there
+</h1>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dist/contributions-snake/dark.svg" />
