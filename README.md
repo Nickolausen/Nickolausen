@@ -22,7 +22,7 @@
     <tr>
       <td><a href="https://www.linkedin.com/in/nicholas-magi-23a5a2240/"><img width="50" height="50" src="https://skillicons.dev/icons?i=linkedin"></a></td>
       <td><a href="https://github.com/NickolausenTheAcademic"><img width="50" height="50" src="https://avatars.githubusercontent.com/u/243875297?s=200&v=4"></a></td>
-      <td><a href="nicholasmagi.it"><img style="background-color: white" width="50" height="50" src="https://nicholasmagi.it/site_icon.png"></a></td>
+      <td><a href="https://nicholasmagi.it"><img style="background-color: white" width="50" height="50" src="https://nicholasmagi.it/site_icon.png"></a></td>
     </tr>
     <tr>
       <td>Check out my <strong>LinkedIn</strong> account for more detailed information about my previous work experiences!</td>
