@@ -27,7 +27,7 @@
     <tr>
       <td>Check out my <strong>LinkedIn</strong> account for more detailed information about my previous work experiences!</td>
       <td>For university-related projects, see my GitHub organization <a href="https://github.com/NickolausenTheAcademic"><code>@NickolausenTheAcademic</code></a></td>
-      <td>I have a personal website @ <a href="nicholasmagi.it"><code>nicholasmagi.it</code></a>, serving solely as portfolio for the moment - more features are going to be added in a foreseeable future!</td>
+      <td>I have a personal website @ <a href="https://nicholasmagi.it"><code>nicholasmagi.it</code></a>, serving solely as portfolio for the moment - more features are going to be added in a foreseeable future!</td>
     </tr>
   </table>
 </div>
