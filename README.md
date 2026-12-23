@@ -1,6 +1,6 @@
 
 <h1> 
-  &nbsp;<img src="assets/hi.gif" width="48" /> Hi! Nickolausen there
+  &nbsp;<img src="assets/hi.gif" width="48" /> Hi! I'm Nickolausen.
 </h1>
 
 <div align="center">
